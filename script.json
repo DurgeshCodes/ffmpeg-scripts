@@ -1,0 +1,89 @@
+{
+  "title": "Every Type of Ape Explained",
+  "meta": {
+    "fps": 24,
+    "style": "explainer"
+  },
+  "scenes": [
+    {
+      "id": "scene_1_intro",
+      "visual": {
+        "type": "image",
+        "path": "assets/apes_collage.png"
+      },
+      "camera": {
+        "x_ratio": 0.5,
+        "y_ratio": 0.5
+      },
+      "duration": 4,
+      "transition": {
+        "type": "fade",
+        "duration": 1
+      }
+    },
+    {
+      "id": "scene_2_gorilla",
+      "visual": {
+        "type": "image",
+        "path": "assets/gorilla.png"
+      },
+      "camera": {
+        "x_ratio": 0.4,
+        "y_ratio": 0.6
+      },
+      "duration": 4,
+      "transition": {
+        "type": "fade",
+        "duration": 1
+      }
+    },
+    {
+      "id": "scene_3_chimp",
+      "visual": {
+        "type": "image",
+        "path": "assets/chimp.png"
+      },
+      "camera": {
+        "x_ratio": 0.6,
+        "y_ratio": 0.5
+      },
+      "duration": 3,
+      "transition": {
+        "type": "fade",
+        "duration": 1
+      }
+    },
+    {
+      "id": "scene_4_orangutan",
+      "visual": {
+        "type": "image",
+        "path": "assets/orangutan.png"
+      },
+      "camera": {
+        "x_ratio": 0.3,
+        "y_ratio": 0.4
+      },
+      "duration": 4,
+      "transition": {
+        "type": "fade",
+        "duration": 1
+      }
+    },
+    {
+      "id": "scene_5_gibbon",
+      "visual": {
+        "type": "image",
+        "path": "assets/gibbon.png"
+      },
+      "camera": {
+        "x_ratio": 0.7,
+        "y_ratio": 0.5
+      },
+      "duration": 3,
+      "transition": {
+        "type": "fade",
+        "duration": 1
+      }
+    }
+  ]
+}
